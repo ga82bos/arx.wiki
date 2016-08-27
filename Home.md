@@ -46,3 +46,10 @@ Bei `n` Werten haben wir `n-1` Vergleiche, ergo
 ## 5. Ergebnis: `alpha-separation`:  
 
 ![](https://raw.githubusercontent.com/ga82bos/arx/ae20d9e61206fa5d6dfed509c488d04802f39da6/alphaseparation.png)
+![](https://raw.githubusercontent.com/ga82bos/arx/e2719ac10e0f046a66c249885d3e0fc691aa342d/separationfunc_formula.png)
+
+## Iterativer Ansatz:
+![](https://raw.githubusercontent.com/ga82bos/arx/7bad7cc1ae5943d9849bcc2b11ac6308137fce00/iterativerAnsatz.png)
+
+## Ganze Funktion:
+![](https://raw.githubusercontent.com/ga82bos/arx/7bad7cc1ae5943d9849bcc2b11ac6308137fce00/separationfunc.png)
